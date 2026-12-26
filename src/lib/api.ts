@@ -1,4 +1,4 @@
-const API="https://student-mental-health-signal.onrender.com/";
+const API="https://student-mental-health-signal-backend.onrender.com";
 export class ApiError extends Error{constructor(message:string,public fields:Record<string,string>={}){super(message)}}
 export async function predict(body:object):Promise<number>{
  let res:Response;
