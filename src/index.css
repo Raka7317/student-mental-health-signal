@@ -1,0 +1,4 @@
+@tailwind base;@tailwind components;@tailwind utilities;
+html{scroll-behavior:smooth;font-size:clamp(16px,.8vw,20px)}h1,h2{font-weight:600}body{@apply bg-paper text-ink font-sans antialiased}
+:focus-visible{@apply outline outline-2 outline-offset-2 outline-cobalt}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
