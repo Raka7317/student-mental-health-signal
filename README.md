@@ -1,3 +1,12 @@
+## Live Deployment
+
+The application is deployed on Render:
+
+- **Frontend:** https://student-mental-health-fronend.onrender.com
+- **Backend API:** https://student-mental-health-signal-backend.onrender.com
+
+The frontend communicates with the backend API to submit questionnaire responses and display the wellbeing estimate.
+
 # Student Mental Health Signal
 
 A web-based wellbeing check-in that uses a machine-learning model to estimate a student's wellbeing score from daily habits and stress-related responses.
@@ -117,14 +126,7 @@ src/lib/api.ts
 
 For local development, configure it to use your local FastAPI server (`http://127.0.0.1:8000`). For a deployed frontend, configure it to use the deployed backend URL.
 
-## Live Deployment
 
-The application is deployed on Render:
-
-- **Frontend:** https://student-mental-health-fronend.onrender.com
-- **Backend API:** https://student-mental-health-signal-backend.onrender.com
-
-The frontend communicates with the backend API to submit questionnaire responses and display the wellbeing estimate.
 
 ### Render backend settings
 
