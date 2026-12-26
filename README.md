@@ -6,7 +6,7 @@ The application asks users 12 questions about their routines and habits, then pr
 
 ## Application Preview
 
-![Student Mental Health Signal dashboard](assets/mental-health-signal.webp)
+![Student Mental Health Signal dashboard](assets/mental-health-signal.png)
 
 ## Features
 
@@ -119,11 +119,12 @@ For local development, configure it to use your local FastAPI server (`http://12
 
 ## Live Deployment
 
-The backend is deployed on Render:
+The application is deployed on Render:
 
-- **Backend:** https://student-mental-health-signal.onrender.com
+- **Frontend:** https://student-mental-health-fronend.onrender.com
+- **Backend API:** https://student-mental-health-signal-backend.onrender.com
 
-The frontend is deployed separately as a Render Static Site. Use the frontend's own Render URL once the Static Site deployment is live.
+The frontend communicates with the backend API to submit questionnaire responses and display the wellbeing estimate.
 
 ### Render backend settings
 
@@ -131,10 +132,7 @@ The frontend is deployed separately as a Render Static Site. Use the frontend's 
 |---|---|
 | Build command | `pip install -r requirements.txt` |
 | Start command | `uvicorn main:app --host 0.0.0.0 --port $PORT` |
-
-The repository pins the Python and scikit-learn versions used by the saved model to help maintain compatibility when loading the model.
-
-### Render frontend settings
+\n### Render frontend settings
 
 | Setting | Value |
 |---|---|
